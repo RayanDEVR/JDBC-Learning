@@ -4,7 +4,7 @@ A beginner-level Java project for learning **JDBC (Java Database Connectivity)**
 
 ## Parts Covered
 
-| File | Part |
+| File | Topic |
 |---|---|
 | `JdbcUtil.java` | Reusable utility methods for loading the MySQL driver, creating a connection, and closing resources |
 | `Part01_Skeleton.java` | Basic JDBC structure: load driver, establish connection, create statement, execute query, and close resources |
